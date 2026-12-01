@@ -63,14 +63,14 @@ dependencies = [
 
 [[package]]
 name = "anyhow"
-version = "1.0.104"
+version = "1.0.105"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "330a5ed07fa54e4702c9d6c4174f74427fc0ef6e214bbd677ae50a5099946470"
+checksum = "2cb931c189b85683d69a5cfad41d4d418671e1ac413dd209f3f2fc31e3cfd902"
 
 [[package]]
 name = "aoc_util"
 version = "0.1.0"
-source = "git+https://github.com/jluszcz/AdventOfCode-rs#1aa147d4e45b60a7bef4960890c2c0e0c2cd5920"
+source = "git+https://github.com/jluszcz/AdventOfCode-rs#48c2ed9ecaecd5b473cfc2334747fa43421d9203"
 dependencies = [
  "anyhow",
  "clap",
