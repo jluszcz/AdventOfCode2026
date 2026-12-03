@@ -16,7 +16,7 @@ repos:
     hooks:
     - id: cargo-fmt
       name: cargo fmt
-      entry: bash -c 'find . -name Cargo.toml -type f -execdir cargo fmt --check -q \;'
+      entry: cargo fmt --all --check
       language: system
       pass_filenames: false
       files: \.rs$
