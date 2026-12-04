@@ -20,3 +20,4 @@ resolver = "2"
 anyhow = "1.*"
 aoc_util = { git = "https://github.com/jluszcz/AdventOfCode-rs" }
 log = "*"
+rstest = "0.29"
