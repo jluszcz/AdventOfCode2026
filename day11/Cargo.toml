@@ -7,3 +7,6 @@ edition = "2024"
 anyhow = { workspace = true }
 aoc_util = { workspace = true }
 log = { workspace = true }
+
+[dev-dependencies]
+rstest = { workspace = true }
