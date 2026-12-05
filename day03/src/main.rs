@@ -71,7 +71,6 @@ fn main() -> Result<()> {
     debug!("Read {} lines", input.len());
 
     let map = parse_map(&input)?;
-    debug!("Map:\n{}", format_map(&map)?);
 
     let squares = count_squares(&map)?;
     info!("{squares}");
