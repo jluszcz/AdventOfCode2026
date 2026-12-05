@@ -66,6 +66,10 @@ fn count_squares(map: &Grid<bool>) -> Result<usize> {
     Ok(count)
 }
 
+fn count_rotated_squares(_map: &Grid<bool>) -> Result<usize> {
+    todo!()
+}
+
 fn main() -> Result<()> {
     let input = aoc_util::init()?;
     debug!("Read {} lines", input.len());
@@ -74,6 +78,9 @@ fn main() -> Result<()> {
 
     let squares = count_squares(&map)?;
     info!("{squares}");
+
+    let rotated_squares = count_rotated_squares(&map)?;
+    info!("{rotated_squares}");
 
     Ok(())
 }
@@ -128,6 +135,25 @@ mod test {
         aoc_util::logging::init_test_logger()?;
 
         assert_eq!(expected, count_squares(&parse_map(&to_lines(map))?)?);
+        Ok(())
+    }
+
+    #[rstest]
+    #[case("#...#\n.....\n.....\n.....\n#...#", 1)]
+    #[case(".#...\n....#\n.....\n#....\n...#.", 1)]
+    #[case("..#..\n.....\n#...#\n.....\n..#..", 1)]
+    #[case("....#..\n.......\n#......\n.......\n......#\n.......\n..#....", 1)]
+    #[case("#..#..#\n.......\n.......\n#..#..#\n.......\n.......\n#..#..#", 6)]
+    #[case("..#....\n....#..\n.#....#\n...#...\n#....#.\n..#....\n....#..", 6)]
+    #[case("#.###\n.##.#\n##.##\n.#.#.\n.##.#", 5)]
+    #[case("#######\n#######\n#######\n#######\n#######\n#######\n#######", 196)]
+    fn test_count_rotated_squares(#[case] map: &str, #[case] expected: usize) -> Result<()> {
+        aoc_util::logging::init_test_logger()?;
+
+        assert_eq!(
+            expected,
+            count_rotated_squares(&parse_map(&to_lines(map))?)?
+        );
         Ok(())
     }
 }
