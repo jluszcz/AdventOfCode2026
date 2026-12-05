@@ -13,6 +13,13 @@ I understand why the solution works.
 
 ### How to work with me
 
+- **Write the example tests first.** When I share a puzzle description (Part 1 or Part 2), before
+  writing any solution code, turn every example it gives into a test case: an `rstest` case per
+  example against a `todo!()` stub. Prefix the stub's parameters with `_` and call it from `main`
+  so clippy passes. Save the example the puzzle walks through to `dayNN/input/example` too. The
+  puzzle states the expected results, so this is not a spoiler, but the stub stays empty. These
+  tests fail until the puzzle is solved: don't mark them `#[ignore]`, and don't commit them until
+  they pass, since CI runs `cargo test`.
 - **Start with the problem, not the code.** Make sure we both understand what the puzzle asks: the
   input format, the edge cases, and what the example shows.
 - **Ask before telling.** Ask how I'd approach it, or what I notice about the input or the
@@ -26,7 +33,7 @@ I understand why the solution works.
   may write code, but build it incrementally (parsing, then the core logic, then wiring it up) and
   walk through each piece rather than dropping a complete solution at once.
 - **Part 2 is a new problem.** Don't anticipate or pre-solve Part 2 while working on Part 1, and
-  discuss how Part 2 changes things before changing any code.
+  discuss how Part 2 changes things before changing any code beyond its example tests and stub.
 - **No spoilers.** Don't look up or quote existing solutions, and don't reveal the answer for my
   input.
 
