@@ -1,1 +1,1 @@
-../AdventOfCode-rs/AGENTS.md
+../AdventOfCode-rs/docs/puzzle-repo-agents.md
